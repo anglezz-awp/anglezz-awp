@@ -21,7 +21,7 @@
     "buttons"
   ],
   "hero": {
-    "greeting": "anglezz, just a tech",
+    "greeting": "just a tech",
     "name": "anglezz-awp",
     "subtitle": "Rust · Python · Kotlin · C++",
     "typing": true,
@@ -82,12 +82,20 @@
         "title": "Ecosystem",
         "items": [
           {
-            "icon": "brand:tauri",
-            "label": "Tauri"
+            "icon": "brand:windows",
+            "label": "Windows"
           },
           {
             "icon": "brand:android",
             "label": "Android"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:tauri",
+            "label": "Tauri"
           },
           {
             "icon": "brand:git",
