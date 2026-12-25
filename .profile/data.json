@@ -1,6 +1,6 @@
 {
- "key": "da4f0e0b",
- "stars": 19,
+ "key": "577fd2d4",
+ "stars": 20,
  "contributions": 72,
  "repos": 4,
  "followers": 4,
@@ -163,7 +163,7 @@
    "url": "https://github.com/anglezz-awp/Pixelflow",
    "text": "Cross-platform VPN client for Windows & Android built with Rust, Tauri v2, Material Design 3 and Xray-core (VLESS, Reality, Hysteria2, TUIC). Современный VPN-клиент для Windows и Android.",
    "fork": false,
-   "stars": 8,
+   "stars": 9,
    "language": "Kotlin",
    "topics": [
     "android",
