@@ -1,17 +1,17 @@
 {
- "key": "577fd2d4",
- "stars": 20,
- "contributions": 72,
+ "key": "6e331be4",
+ "stars": 22,
+ "contributions": 76,
  "repos": 4,
  "followers": 4,
  "languages": [
   [
    "Java",
-   81533965
+   81543869
   ],
   [
    "C++",
-   44666581
+   44683909
   ],
   [
    "C",
@@ -19,7 +19,7 @@
   ],
   [
    "Kotlin",
-   1430164
+   1430308
   ],
   [
    "Python",
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 7,
+    "c": 11,
     "day": 25,
     "today": true
    },
@@ -152,9 +152,9 @@
   {
    "name": "PixelGram",
    "url": "https://github.com/anglezz-awp/PixelGram",
-   "text": "Material You 3 Telegram Desktop client with stealth ghost mode, privacy guard, and customization.",
+   "text": "Unofficial Telegram client for Windows and Android with Material You (Material 3 Expressive), ghost mode, and deleted messages history",
    "fork": false,
-   "stars": 11,
+   "stars": 12,
    "language": "Java",
    "topics": []
   },
@@ -163,7 +163,7 @@
    "url": "https://github.com/anglezz-awp/Pixelflow",
    "text": "Cross-platform VPN client for Windows & Android built with Rust, Tauri v2, Material Design 3 and Xray-core (VLESS, Reality, Hysteria2, TUIC). Современный VPN-клиент для Windows и Android.",
    "fork": false,
-   "stars": 9,
+   "stars": 10,
    "language": "Kotlin",
    "topics": [
     "android",
