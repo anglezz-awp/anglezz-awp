@@ -1,17 +1,17 @@
 {
- "key": "c6a2d7d3",
+ "key": "939e936a",
  "stars": 23,
- "contributions": 99,
+ "contributions": 101,
  "repos": 4,
  "followers": 4,
  "languages": [
   [
    "Java",
-   82452997
+   82459942
   ],
   [
    "C++",
-   44951092
+   44957952
   ],
   [
    "C",
@@ -128,16 +128,20 @@
    {
     "c": 17,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
-  "longest": 4
+  "current": 5,
+  "longest": 5
  },
  "pins": [],
  "all": [
